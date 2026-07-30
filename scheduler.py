@@ -1,8 +1,8 @@
-from integrations.stocks import fetch_stock
+from integrations.recipe import fetch_recipe
 
 from apscheduler.schedulers.background import BackgroundScheduler
 
 scheduler = BackgroundScheduler()
 
-scheduler.add_job(fetch_stock, id="initial_fetch_stock")
-scheduler.add_job(fetch_stock, "interval", minutes=10, id="fetch_stock")
+scheduler.add_job(fetch_recipe, id="initial_fetch_recipe")
+scheduler.add_job(fetch_recipe, "interval", minutes=60, id="fetch_recipe")
