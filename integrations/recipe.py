@@ -4,7 +4,6 @@ from pydantic import BaseModel
 from cache import store
 from config import settings
 
-
 class Ingredient(BaseModel):
     id: int
     name: str
